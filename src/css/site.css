@@ -149,3 +149,4 @@ nav{display:flex;gap:clamp(12px,2.4vw,28px);flex-wrap:wrap}
 .cv span{color:var(--muted);font-variant-numeric:tabular-nums}
 .cv b{font-weight:600;margin-right:6px}
 @media (max-width:520px){.cv li{grid-template-columns:minmax(0,1fr)}}
+.about-photo .shot{border-radius:50%;max-width:300px;border:0}

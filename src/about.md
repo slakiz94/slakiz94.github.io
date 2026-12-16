@@ -5,7 +5,7 @@ permalink: /about/
 summary: Business Development Director at GBG who builds AI agents, automations and apps for sales.
 ---
 <section class="wrap page about">
-  <div class="about-photo">{% shot "Portrait of Tom, 4:5", "4/5", "img/tom-about.jpg" %}</div>
+  <div class="about-photo">{% shot "Tom Sparrow", "1/1", "img/tom-about.jpg" %}</div>
   <div class="prose">
     <h1>About me</h1>
     <p class="dek">I'm Tom. I sell for a living, and I build AI tools that make selling easier.</p>
@@ -22,7 +22,7 @@ summary: Business Development Director at GBG who builds AI agents, automations 
 
 <h2>What I work with</h2>
 <ul class="chips">
-<li>Clay</li><li>AI agents</li><li>Sales automation</li><li>CRM builds</li><li>Claude</li><li>Live transcription</li><li>Consultative AI projects</li>
+<li>Clay</li><li>Go-to-market engineering</li><li>AI agents</li><li>Sales automation</li><li>CRM builds</li><li>Claude</li><li>Live transcription</li><li>Consultative AI projects</li>
 </ul>
 
 <h2>Where I've worked</h2>
