@@ -1,15 +1,18 @@
 ---
 layout: base.njk
 ---
-<article class="wrap article">
+<article class="wrap article project-page">
   <header class="post-head">
-    <p class="meta"><a href="{{ '/' | rel }}#built">Things I’ve built</a> · <span class="pill">{{ status }}</span></p>
+    <p class="meta"><a href="{{ '/' | rel }}#built">Things I’ve built</a> · <span class="pill">{{ status }}</span> {{ platform }}</p>
     <h1>{{ title }}</h1>
     <p class="dek">{{ summary }}</p>
   </header>
-  <div class="gallery">
-    {% for s in shots %}{% shot s.label, s.ratio, s.file %}{% endfor %}
-  </div>
+  {% set hero = shots[0] %}
+  <figure class="hero-shot">
+    {% shot hero.label, hero.ratio, hero.file %}
+    {% if hero.caption %}<figcaption>{{ hero.caption }}</figcaption>{% endif %}
+  </figure>
+  <ul class="facts project-facts">{% for f in facts %}<li><span>{{ f[0] }}</span>{{ f[1] }}</li>{% endfor %}</ul>
   <div class="prose">
     {{ content | safe }}
   </div>

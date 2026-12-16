@@ -3,38 +3,59 @@ title: Call Copilot
 order: 1
 status: In progress
 platform: iPad app
-summary: A live call assistant for my iPad. It listens to sales calls, pops up the right battle card when a topic comes up, and tracks how well I've qualified the deal while I'm still talking.
+summary: A live call assistant I built for my iPad, because nothing I could find was worth paying a subscription for.
 facts:
   - ["Built for", "My own sales calls"]
-  - ["Runs on", "iPad, in the browser"]
-  - ["Listens with", "Deepgram live transcription"]
+  - ["Runs on", "iPad, in Safari"]
+  - ["Listens with", "Deepgram"]
   - ["Thinks with", "Claude"]
 shots:
-  - { label: "Live screen during a call, iPad landscape", ratio: "4/3", file: "img/call-listener-1.jpg" }
-  - { label: "A battle card popping up mid-call", ratio: "4/3", file: "img/call-listener-2.jpg" }
-  - { label: "Past calls with summary", ratio: "4/3", file: "img/call-listener-3.jpg" }
+  - { label: "Call Copilot on an iPad mid-call, showing the live transcript, MEDDICC tracker, a battle card and a suggested question", ratio: "1600/1112", file: "img/call-copilot-classic.webp", caption: "Classic view, ten minutes into a made-up discovery call. Transcript on the left, the card that just came up in the middle, and the next question underneath." }
 ---
 
-## Why I built it
+## The thing I always wanted on calls
 
-On a busy day I'm on calls back to back. I know the product, but in the moment it's easy to forget the one proof point that answers a customer's question, or to hang up and realise I never asked who signs off the budget. Typing notes while listening only makes that worse. I wanted something on the desk next to me that keeps up with the conversation so I can focus on the person.
+For years I've had the same wish on sales calls: something sitting next to me that keeps up with the conversation while I get on with talking to the person. Someone mentions a competitor, and the one proof point that answers it is right there. They give me a deadline, and something reminds me to find out what happens if it slips.
 
-## What it does
+I looked at the tools out there. Some were good, but they were built for whole sales teams and priced that way, and none of them fitted how I actually run a call closely enough to justify the subscription. At some point it dawned on me that building my own was about as easy as finding one, and that way it would do exactly what I wanted. So I built it.
 
-**Before the call**, I fill in a short prep form: who I'm meeting, who's in the room, what I already know and what I want from the call. I can type it or tap *Talk it through* and just say it, and the app fills in the form for me. If it has a briefing for someone's job title, it shows me what that kind of person usually cares about.
+## What happens on a call
 
-**During the call**, the iPad listens and transcribes live. When someone mentions a topic I've written a battle card for, the card pops up with the key facts, a couple of lines I could say out loud, customer proof and good follow-up questions. Live transcription mishears product names, so each card has a "sounds like" list and still pops when the words come out wrong.
+<ol class="steps">
+<li><div>Before the call, I fill in a short prep form: who I'm meeting, what I already know, who they use today and what I want from the call. I can type it, or tap <em>Talk it through</em> and just say it, and the app fills in the form for me.</div></li>
+<li><div>When the call starts, the iPad listens and writes a live transcript. I tap Start and leave it alone.</div></li>
+<li><div>When a topic comes up, the matching battle card slides in: key facts, a couple of lines I could say out loud, a customer story and a good follow-up question. Live transcription sometimes mishears product names, so each card also knows what the wrong versions sound like.</div></li>
+<li><div>All the way through, Claude reads the conversation and suggests the next question, with a line on why it matters right now.</div></li>
+<li><div>Before I hang up, the tiles across the top show what I've covered. MEDDICC, plus why change, why now and why us. Any gaps are easy to spot while there's still time to ask.</div></li>
+<li><div>After the call, it's all saved with the transcript, a summary and the cards that came up, and I can ask for a playback whenever I need it.</div></li>
+</ol>
 
-Across the top of the screen are tiles for my qualification framework. It's MEDDICC by default, but you can rename the tiles to match how you sell. They fill in as the call goes on, so I can see the gaps before I hang up. Claude reads the transcript along with my company profile, battle cards and call prep, and suggests what to ask next.
+<figure class="wide">
+{% shot "Focus view: battle cards floating as coloured tiles with a coach question underneath", "1600/1112", "img/call-copilot-focus.webp" %}
+<figcaption>Focus view hides the transcript. Cards drift in as small tiles as topics come up, and the coach's question sits underneath where I can glance at it.</figcaption>
+</figure>
 
-**After the call**, every conversation is saved with its transcript, a summary and the cards that came up. I can ask for a playback of the whole call whenever I need it.
+The question at the bottom is the part I rely on most. It isn't a script. It reads what the customer has just said and points at the gap, so if someone tells me a third of their applicants drop off, it nudges me to find out whether those people ever come back before I start talking about fixes.
+
+<figure class="wide">
+{% shot "Three battle cards open side by side with a highlighted key question", "1600/1112", "img/call-copilot-cards.webp" %}
+<figcaption>Tap a tile and the full cards open. When the app spots a question that ties the whole call together, it highlights it as the key question.</figcaption>
+</figure>
+
+## What it gives me
+
+Mostly, it lets me listen. I don't type notes during calls any more, so I'm paying attention to the person rather than my keyboard. I don't lose the proof point I know I should mention, and I find out about the missing piece of qualification while the customer is still on the line, not when I'm writing up notes afterwards. My follow-ups are better as well, because the summary is waiting for me when the call ends.
+
+It also does things the way I like them done. If I want a new card or a different set of tiles, I change it that evening.
 
 ## How it's built
 
-The whole app is a single web page that I open in Safari on the iPad. Deepgram handles live transcription and Claude writes the suggestions and summaries. My battle cards, company profile and instructions live in one file I can export and import, so I can move everything to another device in a minute. API keys and call history stay on the iPad.
+The whole app is one web page that I open in Safari on the iPad. Deepgram handles the live transcription and Claude writes the suggestions and summaries. My battle cards, company profile and instructions live in a single file I can export and import, so moving everything to a new device takes a minute. API keys and call history stay on the iPad.
 
-There's also a practice mode. I paste in an old transcript and it plays back line by line as if the call were happening live, which is how I test new battle cards without waiting for a real meeting.
+There's a practice mode too. I paste in an old transcript and it plays back line by line as if the call were live, which is how I test new cards without waiting for a real meeting.
 
-## Status
+## What's next
 
-I use it on my own calls and keep improving it as I go. The next things I want to sort out are better speaker labels and sharper suggestions. The transcript comes from one microphone, so the app has to guess who is talking.
+The transcript comes from one microphone, so the app has to guess who's speaking, and that's the next thing I want to improve. After that, I'd like the suggestions to get sharper as it learns which questions actually move a deal forward.
+
+<p class="small">The screenshots come from a practice run using a made-up company, Fernbrook Bank. No real customer data is shown.</p>
