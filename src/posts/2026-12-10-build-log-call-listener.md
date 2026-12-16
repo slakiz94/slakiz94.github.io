@@ -1,5 +1,5 @@
 ---
-title: "Build log: an iPad app that listens to my calls"
+title: "Build log: Call Copilot, an iPad app that listens to my calls"
 date: 2026-12-10
 category: build-logs
 summary: Why I started building a call listener for the iPad, and what the first version does.

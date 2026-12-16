@@ -12,7 +12,7 @@ summary: Who I am and why I build AI tools for sales.
 
 <p>In practice that means I'm the one who tries the new tools first, works out which ones actually help on a call, and shows the rest of the team how to use them. Some of it works brilliantly. A lot of it doesn't survive contact with a real customer.</p>
 
-<p>That gap got me building. I'm interested in AI apps and custom software made for salespeople, by someone who has done the job. My first project is an <a href="{{ '/built/ipad-call-listener/' | rel }}">iPad app that listens to my calls</a> so I can stop typing notes while I talk.</p>
+<p>That gap got me building. I'm interested in AI apps and custom software made for salespeople, by someone who has done the job. My first project is <a href="{{ '/built/call-copilot/' | rel }}">Call Copilot</a>, an iPad app that listens to my sales calls and puts the right information in front of me while I talk.</p>
 
 <p>On this site I write about AI news, the sales tech I use, what I'm building, and the occasional opinion. If any of that sounds like your kind of thing, get in touch.</p>
 
