@@ -1,0 +1,14 @@
+<ol class="posts">
+{% for post in posts %}{% set cat = post.data.category | category %}
+  <li>
+    <time datetime="{{ post.date | isoDate }}">{{ post.date | date }}</time>
+    <div>
+      <h3><a href="{{ post.url | rel }}">{{ post.data.title }}</a>{% if post.data.placeholder %} <span class="tag">Placeholder</span>{% endif %}</h3>
+      <p>{{ post.data.summary }}</p>
+    </div>
+    <a class="cat" href="{{ ('/blog/' + cat.slug + '/') | rel }}">{{ cat.name }}</a>
+  </li>
+{% else %}
+  <li class="empty">Nothing here yet.</li>
+{% endfor %}
+</ol>

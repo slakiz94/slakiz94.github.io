@@ -1,0 +1,19 @@
+---
+layout: base.njk
+pagination:
+  data: site.categories
+  size: 1
+  alias: c
+permalink: "/blog/{{ c.slug }}/"
+eleventyComputed:
+  title: "{{ c.name }}"
+---
+<section class="wrap page">
+  <header class="page-head">
+    <h1>{{ c.name }}</h1>
+    <p class="dek">{{ c.blurb }}</p>
+    <nav class="cats" aria-label="Categories"><a href="{{ '/blog/' | rel }}">All</a>{% for x in site.categories %}<a {% if x.slug == c.slug %}aria-current="page" {% endif %}href="{{ ('/blog/' + x.slug + '/') | rel }}">{{ x.name }}</a>{% endfor %}</nav>
+  </header>
+  {% set posts = collections.posts | byCategory(c.slug) %}
+  {% include "postlist.njk" %}
+</section>

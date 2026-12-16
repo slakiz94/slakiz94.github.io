@@ -1,0 +1,18 @@
+---
+layout: base.njk
+---
+{% set cat = category | category %}
+<article class="wrap article">
+  <header class="post-head">
+    <p class="meta"><a href="{{ ('/blog/' + cat.slug + '/') | rel }}">{{ cat.name }}</a> · <time datetime="{{ page.date | isoDate }}">{{ page.date | date }}</time> · {{ content | readingTime }}</p>
+    <h1>{{ title }}</h1>
+    {% if summary %}<p class="dek">{{ summary }}</p>{% endif %}
+    {% if placeholder %}<p class="note">Placeholder post. Tom, rewrite or delete this before the site goes live.</p>{% endif %}
+  </header>
+  <div class="prose">
+    {{ content | safe }}
+  </div>
+  <footer class="post-foot">
+    <a href="{{ '/blog/' | rel }}">← All writing</a>
+  </footer>
+</article>

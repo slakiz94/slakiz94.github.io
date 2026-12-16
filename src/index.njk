@@ -1,0 +1,59 @@
+---
+layout: base.njk
+title: Tom Sparrow, AI Champion.
+---
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>Tom Sparrow,<br><em>AI Champion.</em></h1>
+      <p class="lede">{{ site.tagline }}</p>
+      <p class="sub">I work full time in sales. Outside the day job I build small AI apps for the problems I keep running into on calls.</p>
+      <p class="cta"><a class="btn" href="#built">See what I’ve built</a><a class="btn ghost" href="{{ '/blog/' | rel }}">Read the blog</a></p>
+    </div>
+    <div class="hero-photo">{% shot "Portrait of Tom", "4/5", "img/tom-portrait.jpg" %}</div>
+  </div>
+</section>
+
+<section class="band" id="built">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Things I’ve built</h2>
+      <p>Apps I made to fix my own problems at work. More to come.</p>
+    </div>
+    {% for p in collections.projects %}
+    <article class="project">
+      <a class="project-shots" href="{{ p.url | rel }}">
+        {% shot p.data.shots[0].label, p.data.shots[0].ratio, p.data.shots[0].file %}
+      </a>
+      <div class="project-copy">
+        <p class="meta"><span class="pill">{{ p.data.status }}</span> {{ p.data.platform }}</p>
+        <h3><a href="{{ p.url | rel }}">{{ p.data.title }}</a></h3>
+        <p>{{ p.data.summary }}</p>
+        <ul class="facts">{% for f in p.data.facts %}<li><span>{{ f[0] }}</span>{{ f[1] }}</li>{% endfor %}</ul>
+        <a class="more" href="{{ p.url | rel }}">How it works →</a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap writing">
+  <div class="sec-head">
+    <h2>Latest writing</h2>
+    <nav class="cats" aria-label="Categories">{% for c in site.categories %}<a href="{{ ('/blog/' + c.slug + '/') | rel }}">{{ c.name }}</a>{% endfor %}</nav>
+  </div>
+  {% set posts = collections.posts | limit(5) %}
+  {% include "postlist.njk" %}
+  <p><a class="more" href="{{ '/blog/' | rel }}">All writing →</a></p>
+</section>
+
+<section class="band about-teaser">
+  <div class="wrap about-grid">
+    <div>{% shot "Tom at work, landscape", "3/2", "img/tom-working.jpg" %}</div>
+    <div>
+      <h2>About me</h2>
+      <p>I sell for a living, and somewhere along the way I became the person on my team who tries every new AI tool first. Now I build my own.</p>
+      <a class="more" href="{{ '/about/' | rel }}">More about me →</a>
+    </div>
+  </div>
+</section>

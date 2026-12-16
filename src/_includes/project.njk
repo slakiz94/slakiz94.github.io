@@ -1,0 +1,16 @@
+---
+layout: base.njk
+---
+<article class="wrap article">
+  <header class="post-head">
+    <p class="meta"><a href="{{ '/' | rel }}#built">Things I’ve built</a> · <span class="pill">{{ status }}</span></p>
+    <h1>{{ title }}</h1>
+    <p class="dek">{{ summary }}</p>
+  </header>
+  <div class="gallery">
+    {% for s in shots %}{% shot s.label, s.ratio, s.file %}{% endfor %}
+  </div>
+  <div class="prose">
+    {{ content | safe }}
+  </div>
+</article>

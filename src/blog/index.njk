@@ -1,0 +1,14 @@
+---
+layout: base.njk
+title: Writing
+permalink: /blog/
+---
+<section class="wrap page">
+  <header class="page-head">
+    <h1>Writing</h1>
+    <p class="dek">Notes on AI, sales, and the things I build.</p>
+    <nav class="cats" aria-label="Categories"><a aria-current="page" href="{{ '/blog/' | rel }}">All</a>{% for c in site.categories %}<a href="{{ ('/blog/' + c.slug + '/') | rel }}">{{ c.name }}</a>{% endfor %}</nav>
+  </header>
+  {% set posts = collections.posts %}
+  {% include "postlist.njk" %}
+</section>

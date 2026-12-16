@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title and title != site.title %}{{ title }} · Tom Sparrow{% else %}{{ site.title }}{% endif %}</title>
+<meta name="claude:search" content="Personal website and blog for a sales professional who builds AI apps. A showcase of apps they have made, a blog sorted into AI news, sales tech, build logs and opinion, plus an about page and contact links. Editorial serif headlines on a light page with a dark hero band.">
+<meta name="description" content="{{ summary or site.tagline }}">
+<link rel="preload" href="{{ '/fonts/instrument-serif-latin-400-normal.woff2' | rel }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/fonts/inter-latin-wght-normal.woff2' | rel }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/css/site.css' | rel }}">
+<link rel="alternate" type="application/atom+xml" href="{{ '/feed.xml' | rel }}" title="{{ site.title }}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23fff' text-anchor='middle'%3ETS%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="mark" href="{{ '/' | rel }}">Tom Sparrow</a>
+    <nav aria-label="Main">
+      <a href="{{ '/' | rel }}#built">Built</a>
+      <a href="{{ '/blog/' | rel }}">Writing</a>
+      <a href="{{ '/about/' | rel }}">About</a>
+      <a href="{{ '/' | rel }}#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+{{ content | safe }}
+</main>
+<footer class="foot" id="contact">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-title">Say hello.</p>
+      <p>I’m always happy to talk about AI in sales, or about an app you’re trying to build.</p>
+    </div>
+    <ul class="links">
+      <li><a href="{{ site.linkedin }}" rel="me noopener">LinkedIn</a><span>/in/tom-sparrow</span></li>
+      <li><a href="mailto:{{ site.email }}">Email</a><span>{{ site.email }}</span></li>
+      <li><a href="{{ '/feed.xml' | rel }}">RSS</a><span>New posts in your reader</span></li>
+    </ul>
+  </div>
+  <div class="wrap small">© {% year %} Tom Sparrow</div>
+</footer>
+</body>
+</html>
