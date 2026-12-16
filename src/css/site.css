@@ -150,3 +150,17 @@ nav{display:flex;gap:clamp(12px,2.4vw,28px);flex-wrap:wrap}
 .cv b{font-weight:600;margin-right:6px}
 @media (max-width:520px){.cv li{grid-template-columns:minmax(0,1fr)}}
 .about-photo .shot{border-radius:50%;max-width:300px;border:0}
+
+/* post media */
+.prose figure{margin:2em 0}
+.prose figure img{width:100%;border-radius:14px;border:1px solid var(--line);aspect-ratio:3/2;object-fit:cover;background:var(--band)}
+@media (min-width:900px){.prose figure.wide{margin-inline:-90px}}
+.prose figcaption,.prose .small{font-size:13.5px;line-height:1.5;color:var(--muted);margin-top:10px}
+.prose .small{margin-top:-.4em}
+.table-wrap{overflow-x:auto;margin:1.4em 0}
+.prose table{width:100%;border-collapse:collapse;font-size:.95rem;font-variant-numeric:tabular-nums}
+.prose th,.prose td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.prose thead th{font-weight:600;border-bottom:2px solid var(--ink)}
+.prose td:first-child{color:var(--muted)}
+.prose blockquote{margin:1.4em 0;padding-left:18px;border-left:3px solid var(--accent);color:var(--muted)}
+.prose ol li::marker{color:var(--accent);font-weight:600}
