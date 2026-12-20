@@ -45,7 +45,7 @@ export default function (eleventyConfig) {
     const exists = file && import.meta.dirname && require_exists(path.join(import.meta.dirname, "src", file));
     if (exists) {
       const src = eleventyConfig.getFilter("rel").call(this, "/" + file);
-      return `<img class="shot" src="${src}" alt="${label}" style="aspect-ratio:${ratio}" loading="lazy" decoding="async">`;
+      return `<img class="shot" src="${src}" alt="${label}" style="aspect-ratio:${ratio}" loading="${label.includes("speaking") ? "eager" : "lazy"}" decoding="async">`;
     }
     return `<div class="ph" style="aspect-ratio:${ratio}" role="img" aria-label="Placeholder: ${label}"><span>${label}</span>${file ? `<small>Save as <code>src/${file}</code></small>` : ""}</div>`;
   });

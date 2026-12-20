@@ -174,3 +174,4 @@ nav{display:flex;gap:clamp(12px,2.4vw,28px);flex-wrap:wrap}
 .prose .steps li{counter-increment:s;display:grid;grid-template-columns:2.2em minmax(0,1fr);padding:14px 0;margin:0;border-bottom:1px solid var(--line)}
 .steps li::before{content:counter(s);font-family:var(--serif);font-size:1.6rem;line-height:1.1;color:var(--accent)}
 .steps b{font-weight:600}
+.hero-photo .shot{border:0}
