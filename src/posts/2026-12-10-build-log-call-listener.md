@@ -16,7 +16,9 @@ Write a few lines on what kept going wrong on calls. Were you missing details, t
 
 Describe the first version in plain terms. What does it hear, what does it do with that, and what do you see on the screen?
 
-{% shot "iPad screenshot: the app during a live call", "4/3", "img/call-listener-1.jpg" %}
+<figure>
+{% shot "Tom at his desk with Call Copilot open on the iPad", "4/3", "img/call-copilot-ipad.webp" %}
+</figure>
 
 ## What broke
 

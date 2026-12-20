@@ -19,6 +19,11 @@ For years I've had the same wish on sales calls: something sitting next to me th
 
 I looked at the tools out there. Some were good, but they were built for whole sales teams and priced that way, and none of them fitted how I actually run a call closely enough to justify the subscription. At some point it dawned on me that building my own was about as easy as finding one, and that way it would do exactly what I wanted. So I built it.
 
+<figure class="wide">
+{% shot "Tom at his desk with the Call Copilot prep screen on the monitor and the app open on the iPad", "4/3", "img/call-copilot-desk.webp" %}
+<figcaption>My setup: the prep screen on the big monitor, and the iPad beside the laptop, ready to listen once the call starts.</figcaption>
+</figure>
+
 ## What happens on a call
 
 <ol class="steps">
