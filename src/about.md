@@ -2,23 +2,23 @@
 layout: base.njk
 title: About
 permalink: /about/
-summary: Business Development Director at GBG who builds AI agents, automations and apps for sales.
+summary: Who I am, where I'm from, and why I build AI tools.
 ---
 <section class="wrap page about">
   <div class="about-photo">{% shot "Tom Sparrow", "4/5", "img/tom-about.webp" %}</div>
   <div class="prose">
     <h1>About me</h1>
-    <p class="dek">I'm Tom. I sell for a living, and I build AI tools that make selling easier.</p>
+    <p class="dek">I'm Tom. I work in sales, and in my spare time I build AI tools.</p>
 
-<p>By day I'm a Business Development Director for EMEA at GBG, helping banks, fintechs and other regulated businesses check who their customers are and keep fraud out. I'm also the person on the team who builds things with AI.</p>
+<p>I grew up on a farm in Devon and now live in London. It's a very different pace of life, busier and louder, and I like it, though I still notice the change. In the summer most of my weekends go on cricket, which I'm properly keen on.</p>
 
-<p>Most of my career has been in tech sales, much of it close to data and AI. At Couchbase I sold database platforms, beat my target eight quarters in a row and was named SDR of the Quarter twice. At Naviga I sold AI-driven content automation and finished at 120% of quota. Before GBG I was a Senior Account Executive on the AI team at Cockroach Labs, working with companies building AI products.</p>
+<p>During the week I'm a Business Development Director for EMEA at GBG, working with banks, fintechs and other regulated businesses on how they check who their customers are and keep fraud out. Before that I spent a few years in tech sales at Couchbase, Naviga and Cockroach Labs, much of it close to data and AI.</p>
 
-<p>At some point I stopped only selling AI and started building with it. At GBG I've built AI agents and automations for the sales team, set up CRMs, and used Clay for account research and list building. I've also run a few consultative AI projects for clients, where I work out where AI can save them time and then build it. On my own time I've built <a href="{{ '/built/tell/' | rel }}">Tell</a>, which listens to my sales calls and puts the right information in front of me while I talk, and <a href="{{ '/built/tell-crm/' | rel }}">Tell CRM</a>, a CRM that fills itself in from those calls.</p>
+<p>Somewhere along the way I stopped only selling AI and started building with it. At work that's meant AI agents and automations for the sales team, setting up CRMs, and a lot of Clay for account research. I've also done a few consultative AI projects for clients, working out where AI could save them time and then building it. On my own time I've made <a href="{{ '/built/tell/' | rel }}">Tell</a>, which listens to my sales calls and puts the right information in front of me while I talk, and <a href="{{ '/built/tell-crm/' | rel }}">Tell CRM</a>, which fills itself in from those calls.</p>
 
-<p>I've always had a creative streak, and building is where it goes now. I like helping people, and my favourite kind of problem is one that looks like it needs more hours but really needs a better idea. The best part is showing someone a tool that gives them their afternoon back and hearing them say "wow".</p>
+<p>I've always had a creative streak, and building is where it goes now. I like helping people, and my favourite kind of problem is one that looks like it needs more hours but really needs a better idea. The best bit is showing someone a tool that gives them their afternoon back and hearing them say "wow".</p>
 
-<p>Here I write about AI news, sales tech, what I'm building and the odd opinion. If you want to talk about AI in sales, or you have a problem you think AI could fix, get in touch.</p>
+<p>This blog is where I write about AI news, sales tech, what I'm building and the odd opinion. If any of that is your sort of thing, or you've got a problem you think AI could help with, get in touch.</p>
 
 <h2>What I work with</h2>
 <ul class="chips">
