@@ -1,16 +1,16 @@
 ---
-title: Call Copilot
+title: Tell
 order: 1
 status: In progress
-platform: iPad app
-summary: A live call assistant I built for my iPad, because nothing I could find was worth paying a subscription for.
+platform: Call assistant
+summary: A live call assistant I built for myself, because nothing I could find was worth paying a subscription for. It started on my iPad and now runs on my computer too.
 facts:
   - ["Built for", "My own sales calls"]
-  - ["Runs on", "iPad, in Safari"]
+  - ["Runs on", "iPad or computer, in the browser"]
   - ["Listens with", "Deepgram"]
   - ["Thinks with", "Claude"]
 shots:
-  - { label: "Call Copilot on an iPad mid-call, showing the live transcript, MEDDICC tracker, a battle card and a suggested question", ratio: "1600/1112", file: "img/call-copilot-classic.webp", caption: "Classic view, ten minutes into a made-up discovery call. Transcript on the left, the card that just came up in the middle, and the next question underneath." }
+  - { label: "Tell on an iPad mid-call, showing the live transcript, MEDDICC tracker, a battle card and a suggested question", ratio: "1600/1112", file: "img/call-copilot-classic.webp", caption: "Classic view, ten minutes into a made-up discovery call. Transcript on the left, the card that just came up in the middle, and the next question underneath." }
 ---
 
 ## The thing I always wanted on calls
@@ -20,7 +20,7 @@ For years I've had the same wish on sales calls: something sitting next to me th
 I looked at the tools out there. Some were good, but they were built for whole sales teams and priced that way, and none of them fitted how I actually run a call closely enough to justify the subscription. At some point it dawned on me that building my own was about as easy as finding one, and that way it would do exactly what I wanted. So I built it.
 
 <figure class="wide">
-{% shot "Tom at his desk with the Call Copilot prep screen on the monitor and the app open on the iPad", "4/3", "img/call-copilot-desk.webp" %}
+{% shot "Tom at his desk with the Tell prep screen on the monitor and the app open on the iPad", "4/3", "img/call-copilot-desk.webp" %}
 <figcaption>My setup: the prep screen on the big monitor, and the iPad beside the laptop, ready to listen once the call starts.</figcaption>
 </figure>
 
@@ -55,12 +55,20 @@ It also does things the way I like them done. If I want a new card or a differen
 
 ## How it's built
 
-The whole app is one web page that I open in Safari on the iPad. Deepgram handles the live transcription and Claude writes the suggestions and summaries. My battle cards, company profile and instructions live in a single file I can export and import, so moving everything to a new device takes a minute. API keys and call history stay on the iPad.
+Tell runs in the browser, so there's nothing to install. It's built with React and TypeScript. Deepgram handles the live transcription, and Claude writes the suggestions and summaries. When I sign in, my calls and setup stay in step across the iPad and the computer, through the same account as the CRM.
 
-There's a practice mode too. I paste in an old transcript and it plays back line by line as if the call were live, which is how I test new cards without waiting for a real meeting.
+There's a simpler practice mode as well. I paste in an old transcript and it plays back line by line as if the call were live, which is how I test new cards without waiting for a real meeting.
 
-## What's next
+## What's changed since the first version
 
-The transcript comes from one microphone, so the app has to guess who's speaking, and that's the next thing I want to improve. After that, I'd like the suggestions to get sharper as it learns which questions actually move a deal forward.
+Tell started as one web page on my iPad. It's since been rebuilt properly, and it's grown a lot.
+
+It now runs on a computer as well. There it can hear both sides of a video call, so the transcript knows who said what instead of guessing from one microphone. A small pop-out window sits on top of Zoom or Teams, so the cards and the next question stay in view while I'm looking at the customer.
+
+There's an AI practice mode too. I talk, and an AI buyer talks back out loud, playing someone built from my call prep. The cards and suggestions work just as they would on a real call, so I can rehearse a tricky conversation the night before.
+
+Saved calls can be replayed. I drag a slider to any moment and see the transcript, the cards and the suggestions exactly as they were at that point.
+
+The biggest change is that calls no longer stop at a summary. When a call ends, Tell suggests what to update in my CRM, quoting what the customer actually said, and I check it before anything is saved. I got tired of copying notes across by hand, so I built the CRM as well: <a href="{{ '/built/tell-crm/' | rel }}">Tell CRM</a>.
 
 <p class="small">The screenshots come from a practice run using a made-up company, Fernbrook Bank. No real customer data is shown.</p>

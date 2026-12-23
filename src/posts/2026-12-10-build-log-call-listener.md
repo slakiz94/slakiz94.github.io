@@ -1,5 +1,5 @@
 ---
-title: "Build log: Call Copilot, an iPad app that listens to my calls"
+title: "Build log: Tell, an iPad app that listens to my calls"
 date: 2026-12-10
 category: build-logs
 summary: Why I started building a call listener for the iPad, and what the first version does.
@@ -17,7 +17,7 @@ Write a few lines on what kept going wrong on calls. Were you missing details, t
 Describe the first version in plain terms. What does it hear, what does it do with that, and what do you see on the screen?
 
 <figure>
-{% shot "Tom at his desk with Call Copilot open on the iPad", "4/3", "img/call-copilot-ipad.webp" %}
+{% shot "Tom at his desk with Tell open on the iPad", "4/3", "img/call-copilot-ipad.webp" %}
 </figure>
 
 ## What broke
