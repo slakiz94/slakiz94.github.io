@@ -1,3 +1,6 @@
 node_modules/
 _site/
 .DS_Store
+# Marketing notes written by Claude skills: this repository is public, keep them out of git
+.agents/
+.claude/product-marketing.md
